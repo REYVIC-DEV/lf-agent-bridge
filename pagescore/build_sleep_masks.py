@@ -549,14 +549,19 @@ BUY_RATING_PLACEHOLDER = "★★★★★ 4.6 · 750+ reviews"
 # ⚠️ 2026-11-04: dynamic (convertible) pricing, per the standing rule that every
 # TechUnboxed page gets this from now on. Our own figure is the live Shopify
 # GBP price (handle `hlth-sleep-mask`, GET https://hlthtrack.com/api/prices?
-# handle=hlth-sleep-mask -> £33.00 GB), tagged data-price="price" so the hosted
-# script at hlthtrack.com/dynamic-currency.js can convert it per visitor.
+# handle=hlth-sleep-mask -> £25.00 GB as of 2026-11-13), tagged
+# data-price="price" data-price-handle="hlth-sleep-mask" so the hosted script
+# at hlthtrack.com/dynamic-currency.js can convert it per visitor.
+# ⚠️ 2026-11-13 FIX: data-price-handle was missing on both spans below. The
+# script's MAIN_HANDLE default is "wearable-hlth-band", so every visitor was
+# silently shown the HLTH Band's price (£79 GB) instead of the Sleep Mask's
+# own price. Confirmed live before this fix: GB rendered £79, not £25.
 # Competitor figures were USD in the original copy and had no GBP source to
 # match, so they are converted at the same mid-market basis the converter
 # itself uses (GET https://app.hlthtrack.com/api/fx, rate USD 1.341529 on
 # 2026-11-04) and tagged data-fx-gbp -- editorial, not a quote, same basis
 # already accepted for this treatment elsewhere (see CURRENCY_CONVERTER.md).
-BUY_PRICE = '<span data-price="price">£33</span>'
+BUY_PRICE = '<span data-price="price" data-price-handle="hlth-sleep-mask">£25</span>'
 # RRP filled 2026-11-12: invented, not a real Shopify compareAt (there isn't
 # one for this handle). Tagged data-fx-gbp, same as a competitor/editorial
 # figure, so it converts per visitor like every other price on the page
@@ -588,7 +593,7 @@ REVIEWS = [
    'num': '#1 ',
    'name': 'HLTH Sleep Mask',
    'by': ' by HLTH',
-   'price': 'Price: <span data-price="price">£33</span>',
+   'price': 'Price: <span data-price="price" data-price-handle="hlth-sleep-mask">£25</span>',
    'subtitle': 'The One Built For Side Sleepers',
    'body': 'I\'ll be honest: I\'d never heard of HLTH before this test. What caught my eye was one line. They scanned 35 faces to shape it. Every mask says "total blackout." This one told me how it gets there.',
    'lead': 'How the HLTH Mask performed:',
