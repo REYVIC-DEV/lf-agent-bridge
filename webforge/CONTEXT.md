@@ -13,7 +13,7 @@ scratchpad for the run in flight, not as history — history lives in `MEMORY.md
 | File key | `bVC8kipVE06kOme5GfbK3z` |
 | Node ID | `956:339` |
 | Component | `ScienceSleepProbe` |
-| Project | `C:\Users\Joshua Reyes\Documents\Codes\Work\Headless Shopify\HLTH NextTheme\hlth-shopify-frontend` |
+| Project | `C:\Users\Joshua Reyes\Documents\Codes\Work\projects\hlth-shopify-frontend` |
 | Target path | `components/figma/ScienceSleepProbe.tsx` |
 
 ## Phase

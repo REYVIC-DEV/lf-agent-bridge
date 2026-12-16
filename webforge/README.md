@@ -54,7 +54,7 @@ the harness at the real one instead:
 
 ```bash
 npm run harness -- \
-  --project "C:/Users/Joshua Reyes/Documents/Codes/Work/Headless Shopify/HLTH NextTheme/hlth-shopify-frontend" \
+  --project "C:/Users/Joshua Reyes/Documents/Codes/Work/projects/hlth-shopify-frontend" \
   --figma-url <url> --component-name <Name>
 ```
 
